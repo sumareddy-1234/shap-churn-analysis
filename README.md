@@ -1,44 +1,39 @@
-\# SHAP Customer Churn Project
+# SHAP Customer Churn Project
 
 
 
-\## Overview
+## Overview
 
 This project predicts customer churn using a RandomForest model and explains predictions using SHAP.
 
 
 
-\## Files
+## Files
 
-\- SHAP\_Customer\_Churn.ipynb → Full notebook
+- SHAP_Customer_Churn.ipynb → Full notebook
 
-\- requirements.txt → Dependencies
-
-
-
-\## How to Run
-
-1\. Install requirements
-
-2\. Open notebook
-
-3\. Run all cells
+- requirements.txt → Dependencies
 
 
 
-\## Key Insights
+## How to Run
 
-\- High monthly charges increase churn
+1. Install requirements
 
-\- Month-to-month contracts increase churn
+2. Open notebook
 
-\- Short tenure customers churn more
+3. Run all cells
 
 
 
-\## Video Walkthrough
+## Key Insights
 
-(Add your video link here)
+- High monthly charges increase churn
+
+- Month-to-month contracts increase churn
+
+- Short tenure customers churn more
+
 
 
 
